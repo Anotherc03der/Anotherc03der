@@ -11,15 +11,15 @@ offensive security / threat intelligence / detection engineering
 
 <div align="center">
 
-<a href="https://github.com/Anotherc03der"><img src="https://img.shields.io/badge/member_since-2013-33ff66?style=for-the-badge&logo=github&logoColor=white" alt="member since 2013"></a>
+<a href="https://github.com/Anotherc03der"><img src="https://img.shields.io/badge/member_since-2013-abd200?style=for-the-badge&logo=github&logoColor=black" alt="member since 2013"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Anotherc03der&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=radical">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Anotherc03der&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=merko">
   <img src="https://github-readme-stats.vercel.app/api?username=Anotherc03der&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=default" height="170" alt="stats">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Anotherc03der&hide_border=true&mode=daily&theme=radical">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Anotherc03der&hide_border=true&mode=daily&theme=merko">
   <img src="https://streak-stats.demolab.com?user=Anotherc03der&hide_border=true&mode=daily&theme=default" height="170" alt="streak">
 </picture>
 
